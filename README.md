@@ -39,6 +39,10 @@ RAVDESS Speech Audio Dataset.
 - Accuracy: 46.67%
 - Macro F1 Score: 45.39%
 
+## Demo Video
+
+[Watch EmotionSense AI Demo](demo/EmotionSense_Demo.mp4)
+
 ## Features
 - Audio upload and emotion prediction
 - Model performance comparison
