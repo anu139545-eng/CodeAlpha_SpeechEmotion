@@ -1,3 +1,4 @@
+
 # EmotionSense AI
 ### Advanced Speech Emotion Recognition & Analysis Platform
 
@@ -33,7 +34,7 @@ RAVDESS Speech Audio Dataset.
 - Extra Trees
 
 ## Model Performance
-Best Model: Tuned SVM
+**Best Model:** Tuned SVM
 
 - Accuracy: 46.67%
 - Macro F1 Score: 45.39%
@@ -51,3 +52,13 @@ Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python -m streamlit run app.py
+```
+
+## Disclaimer
+This project is developed for educational purposes. Predicted emotions are machine learning estimates and should not be treated as definitive assessments of a person's feelings.
